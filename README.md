@@ -28,3 +28,12 @@ An enterprise campus asset lifecycle management portal built to track physical I
 ```bash
 git clone [https://github.com/Kshama-Hiremath/scalms-campus-portal.git](https://github.com/Kshama-Hiremath/scalms-campus-portal.git)
 cd scalms-campus-portal
+
+├── public/assets/aistudio/   # Static assets
+├── src/                      # Application components, pages, and services
+├── firebase-applet-config.json
+├── index.html
+├── package.json
+├── server.ts                 # Backend server entry point
+├── tsconfig.json
+└── vite.config.ts
