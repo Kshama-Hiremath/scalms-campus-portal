@@ -1,0 +1,8 @@
+{
+  "name": " Smart Campus Asset Lifecycle Management System (SCALMS)",
+  "description": "Enterprise campus asset management for physical hardware across procurement, registration, allocation, maintenance, transfer, retirement, and disposal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
